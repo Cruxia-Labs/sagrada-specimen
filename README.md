@@ -1,21 +1,23 @@
 # sagrada-specimen
 
+[![Guard](https://github.com/Cruxia-Labs/sagrada-specimen/actions/workflows/sagrada-guard.yml/badge.svg)](https://github.com/Cruxia-Labs/sagrada-specimen/actions)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-111111?style=flat-square)](LICENSE)
+[![Instrument: sagrada-linter](https://img.shields.io/badge/Instrument-sagrada--linter-EB0F10?style=flat-square)](https://github.com/Cruxia-Labs/sagrada-linter)
+
 A test repo with scripted git history for
 [sagrada-linter](https://github.com/Cruxia-Labs/sagrada-linter). Every commit
 is synthetic, with fixed dates. Nothing here measured anything real.
 
 ## Try it
 
-```
+```bash
 git clone https://github.com/Cruxia-Labs/sagrada-specimen
 cd sagrada-specimen
 uvx sagrada-linter read .
 ```
 
-No install, in a browser: paste `Cruxia-Labs/sagrada-specimen` into the
-reader at [cruxia.dev](https://cruxia.dev/) (or
-[cruxia.ai/graveyard](https://cruxia.ai/graveyard/)). Runs against the
-GitHub API from your browser; check devtools.
+No install, in a browser: inspect the live census and browser reader at
+[beliefrotindex.com](https://beliefrotindex.com/).
 
 ## What's planted
 
@@ -43,3 +45,11 @@ rule without declaring it are blocked by `sagrada-linter guard --check` in
 CI, with the rule's kill history in the failure. A declared restoration
 (`sagrada:allow` + reason) passes. Try it: open a PR that brings any locked
 rule back.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
+
+---
+
+**Cruxia-Labs Ecosystem:** [`cruxia`](https://github.com/Cruxia-Labs/cruxia) · [`onesesh`](https://github.com/Cruxia-Labs/onesesh) · [`collexiv-capsules`](https://github.com/Cruxia-Labs/collexiv-capsules) · [`er1-spec`](https://github.com/Cruxia-Labs/er1-spec) · [`sagrada-linter`](https://github.com/Cruxia-Labs/sagrada-linter) · [`sagrada-distill`](https://github.com/Cruxia-Labs/sagrada-distill) · [`sagrada-mcp`](https://github.com/Cruxia-Labs/sagrada-mcp) · [`campanile`](https://github.com/Cruxia-Labs/campanile) · [`buto`](https://github.com/Cruxia-Labs/buto)
